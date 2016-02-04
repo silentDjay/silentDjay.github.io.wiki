@@ -1,16 +1,16 @@
-__A Fixed mindset causes people to run from difficulty. A person with a Fixed Mindset values wisdom and talent over effort, strategy, and grit. 
+_A Fixed mindset causes people to run from difficulty. A person with a Fixed Mindset values wisdom and talent over effort, strategy, and grit. _
 
-With a Growth mindset, people tend to engage deeply with difficulties, mistakes, and errors. A Growth mindset encourages praise for the process of working to solve a problem.
+_With a Growth mindset, people tend to engage deeply with difficulties, mistakes, and errors. A Growth mindset encourages praise for the process of working to solve a problem._
 
-We should concentrate on (not) YET, instead of NOW. 
+_We should concentrate on (not) YET, instead of NOW. _
 
-When I consider the Fixed versus Growth mindset debate with regard to my own personal history of challenges, effort, and achievement, I am drawn towards one particular manifestation of a Fixed mindset that I’ve struggled with my entire life. I’m very close with a group of about 10 high school friends around whom I essentially became an adult. We were around each other during the very structured rigors of school, supported each other through our individual college experiences, and have remained close as we’ve gone on our own career paths and life goals. In this vein, I naturally want to view the paths that they’ve taken and chosen as a template for how my life could have turned out, and of course, self-critical human being that I am, I tend to think my own life path pales in comparison to those of my ‘traditionally’ successful friends. 
+_When I consider the Fixed versus Growth mindset debate with regard to my own personal history of challenges, effort, and achievement, I am drawn towards one particular manifestation of a Fixed mindset that I’ve struggled with my entire life. I’m very close with a group of about 10 high school friends around whom I essentially became an adult. We were around each other during the very structured rigors of school, supported each other through our individual college experiences, and have remained close as we’ve gone on our own career paths and life goals. In this vein, I naturally want to view the paths that they’ve taken and chosen as a template for how my life could have turned out, and of course, self-critical human being that I am, I tend to think my own life path pales in comparison to those of my ‘traditionally’ successful friends. _
 
-To compare yourself to anybody else’s choices, achievements, life status, goals, riches, etc., in order to assess your own personal success is to miss the point entirely. If you are doing it to people you are close to, then it is probably also the case that they have thought very similar thoughts about your own life path. Not only that, but it is a great way to ignore and neglect the path toward self-improvement. The only valid, valuable comparison one should make of themselves is between where you were before you started struggling with a problem and where you are now. To know that you faced a problem with effort, planning, and smarts, and made it somewhere as a result, is what learning and personal growth is all about. 
+_To compare yourself to anybody else’s choices, achievements, life status, goals, riches, etc., in order to assess your own personal success is to miss the point entirely. If you are doing it to people you are close to, then it is probably also the case that they have thought very similar thoughts about your own life path. Not only that, but it is a great way to ignore and neglect the path toward self-improvement. The only valid, valuable comparison one should make of themselves is between where you were before you started struggling with a problem and where you are now. To know that you faced a problem with effort, planning, and smarts, and made it somewhere as a result, is what learning and personal growth is all about. _
 
-The most compelling example you can set is the one for yourself, to make you believe that you can improve, do better, and become what you never even considered possible.
+_The most compelling example you can set is the one for yourself, to make you believe that you can improve, do better, and become what you never even considered possible._
 
-I can improve by moving beyond this reductive way of assessing my own personal development and simply focus on consistently putting forth genuine effort against the challenges that I'll face in the course.__
+_I can improve by moving beyond this reductive way of assessing my own personal development and simply focus on consistently putting forth genuine effort against the challenges that I'll face in the course._
 
 ---
 
