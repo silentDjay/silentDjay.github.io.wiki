@@ -1,4 +1,4 @@
-_A Fixed mindset causes people to run from difficulty. A person with a Fixed Mindset values wisdom and talent over effort, strategy, and grit. 
+__A Fixed mindset causes people to run from difficulty. A person with a Fixed Mindset values wisdom and talent over effort, strategy, and grit. 
 
 With a Growth mindset, people tend to engage deeply with difficulties, mistakes, and errors. A Growth mindset encourages praise for the process of working to solve a problem.
 
@@ -10,7 +10,7 @@ To compare yourself to anybody else’s choices, achievements, life status, goal
 
 The most compelling example you can set is the one for yourself, to make you believe that you can improve, do better, and become what you never even considered possible.
 
-I can improve by moving beyond this reductive way of assessing my own personal development and simply focus on consistently putting forth genuine effort against the challenges that I'll face in the course._
+I can improve by moving beyond this reductive way of assessing my own personal development and simply focus on consistently putting forth genuine effort against the challenges that I'll face in the course.__
 
 ---
 
