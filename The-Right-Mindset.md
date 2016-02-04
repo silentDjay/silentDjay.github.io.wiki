@@ -18,17 +18,6 @@ _I can improve by moving beyond this reductive way of assessing my own personal 
 
 1. _https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en_
 
-## Notes from The Power of Yet TED Talk ##
-
-A Fixed mindset causes people to run from difficulty. 
-With a Growth mindset, people tend to engage deeply with difficulties, mistakes, and errors. 
-
-We should concentrate on (not) YET, instead of NOW. 
-
-Do not praise wisdom or talent, praise the process of working to solve a problem (effort, strategy, etc.). 
-
-
-
 ##And here are the instructions, straight from the source
 
 Research The Growth Mindsets by Dr. Carol Dweck, starting with the videos provided below. Document your sources on your wiki page, targeting a short journal entry that includes all of the following:
