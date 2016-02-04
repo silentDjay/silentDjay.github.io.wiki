@@ -16,8 +16,9 @@ I know that I take a long time to digest new information and concepts, and that 
 
 ###Sources Used for Inspiration###
 
-1. _https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en_
-2. _https://www.khanacademy.org/youcanlearnanything_
+1. https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en
+2. https://www.khanacademy.org/youcanlearnanything
+3. https://www.brainpickings.org/2014/01/29/carol-dweck-mindset/
 
 ##And here are the instructions, straight from the source
 
