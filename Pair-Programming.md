@@ -23,13 +23,17 @@ _Expert-Expert_
 This is the type of pair programming when two experts work together, switching roles frequently, as is typical with all varieties of Pair Programming. The extensive knowledge of each person in the pair usually translates into a high level of efficiency in completing a project. This method, however, does not typically result in innovative approaches to solving problems, instead falling back on tried-and-true solutions (with which both members have experience).
 
 _Expert-Novice_
+
 This method of pair programming can usually be categorized with the mentor/novice dynamic. The novice, if outspoken and unintimidated by their more experienced partner, is likely to question established practices and introduce novel ideas in tacking the project, likely causing the mentor to do so as well. This dynamic requires both assertiveness by the novice to voice questions and patience and willingness to listen on the part of the expert.
 
 _Novice-Novice_
+
 While this is mutually beneficial to the partners versus working individually, the efficiency of this method to finish projects can suffer due to the inexperience of both partners. 
 
 _Remote Pair Programming_
+
 While pair programming is typically performed by two people working on the same machine, geographic separation of parters can require pair programming to be performed remotely. This method requires extensive use of technologies such as screen sharing and voice and video chat to ensure fluid communication in the pair programming process. 
+
 ---
 
 **Sources cited**
