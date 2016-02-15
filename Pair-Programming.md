@@ -15,7 +15,7 @@ This technique allows the person writing the code to solely concentrate on the t
 
 One of the theories behind this technique is that a second pair of eyes is very useful in spotting typographical or syntax errors in the code, which we all know are the most common types of errors in software development.
 
-With respect to my time at The Iron Yard, I've found it incredibly useful to have another person look over my code when I'm trying to find the cause of unexpected behavior. Strangely, simply having another set of eyes on my code often  'inspires' me to quickly see the source of the problem. Asking for help serves as a necessary reminder that there are **always** other ways of looking at something. 
+With respect to Pair Programming so far during my time at The Iron Yard, I've found it incredibly useful to have another person look over my code when I'm trying to find the cause of unexpected behavior. Strangely, simply having another set of eyes on my code often  'inspires' me to quickly see the source of the problem. Asking for help serves as a necessary reminder that there are **always** other ways of looking at something. 
 
 **Varieties of Pair Programming**
 
