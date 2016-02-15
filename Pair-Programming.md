@@ -11,7 +11,7 @@ Your journal entry is due next Monday._
 
 Pair programming is an Agile software development technique in which two software developers work together on the same machine. One person writes the code while the other observes and reviews each line of code as it is written. These roles are switched frequently. 
 
-This technique allows the person writing the code to solely concentrate on the tactical aspects of writing the code, while the observer can think about the code at a higher strategic level about the project as a whole, anticipating questions to be answered or problems to be encountered later in development. 
+This technique allows the person writing the code to solely concentrate on the tactical aspects of writing the code, while the observer can consider the code and the project as a whole at a higher strategic level, anticipating questions to be answered or problems to be encountered later in development. 
 
 One of the theories behind this technique is that a second pair of eyes is very useful in spotting typographical or syntax errors in the code, which we all know are the most common types of errors made in software development.
 
