@@ -34,6 +34,7 @@ _Remote Pair Programming_
 
 While pair programming is typically performed by two people working on the same machine, geographic separation of parters can require pair programming to be performed remotely. This method requires extensive use of technologies such as screen sharing and voice and video chat to ensure fluid communication in the pair programming process. 
 
+With respect to my time at The Iron Yard, I've found it incredibly useful to have another person look over my code when I'm trying to find the cause of unexpected behavior. Strangely, simply having another set of eyes on my code often  'inspires' me to quickly see the source of the problem. Asking for help serves as an individual reminder that there are *always* other ways of looking at something. 
 ---
 
 **Sources cited**
