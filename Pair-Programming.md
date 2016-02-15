@@ -34,6 +34,7 @@ While this is mutually beneficial to the partners versus working individually, t
 _Remote Pair Programming_
 
 While pair programming is typically performed by two people working on the same machine, geographic separation of parters can require pair programming to be performed remotely. This method requires extensive use of technologies such as screen sharing and voice and video chat to ensure fluid communication in the pair programming process. 
+
 ---
 
 **Sources cited**
