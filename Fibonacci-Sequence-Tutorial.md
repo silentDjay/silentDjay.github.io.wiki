@@ -1,12 +1,8 @@
-This week's blog entry will be a little different. You know all the wonderful tutorials you've been finding and using since you started The Iron Yard? Now it's time to give back with your own.
-
-Write one tutorial-style post that explains one technical thing you've learned in the past two weeks.
-
----
+This tutorial will cover one of week 2's homework assignments:
 
 _By considering the terms in the Fibonacci sequence whose values do not exceed 4 million, find the sum of the even-valued terms._
 
-Below is a solution to this problem, written in JavaScript:
+Here is a solution to this problem, written in JavaScript:
 
     1     var fibNacho = 1;
     2     var prevNacho = 0;
@@ -61,7 +57,23 @@ This line ends the code within the if statement we started on line 6.
 
     9       fibNachoKeep = fibNacho;
 
-On this line, we are assigning a new value to the variable fibNachoKeep
+On this line, we are assigning an initial (and new, as the while loop iterates) value to the variable fibNachoKeep (remember, we didn't assign a value for this variable when we created it on line 4). We are giving fibNachoKeep the value of the current value of fibNacho, our 'current' Fibonacci number.
+
+    10      fibNacho = fibNacho + prevNacho;
+
+This is the line that creates our Fibonacci sequence. Remember, each subsequent number in the Fibonacci sequence is the sum of the previous two. Here we are assigning fibNacho the value of the current value of fibNacho (our 'current' Fibonacci number) plus the current value of prevNacho (our 'previous' Fibonacci number). Now we have a new 'current' Fibonacci number. 
+
+    11      prevNacho = fibNachoKeep;
+
+And here we get our new 'previous' Fibonacci number. We assigned fibNachoKeep the value of our 'current' number on line 9 (before we updated fibNacho's value on line 10), and now we are giving our 'previous' Fibonacci number that value. We've now remembered all values in our sequence that we'll need to create our next number after we've done with the current one what we want. 
+
+    12    }
+
+On this line, we close our the while loop we started on line 5. The while loop knows what it has to do at this point - it goes back to the boolean statement we gave to it when we initialized it on line 5. So we'll again check whether the current value of fibNacho is less than or equal to 4 million. If it still meets that requirement, the program will execute the code within the while loop again. And again. And again. Until...
+
+    13    console.log(sumEvenNacho);
+
+fibNacho is greater than 4 million, when we will "print" (via console.log()) the current value of sumEvenNacho, which if calculated via this (and any other correct solution), is 4,613,732.
 
 ---
 
