@@ -45,7 +45,7 @@ And our final variable, _fibNachoKeep_, is declared but not given any initial va
 
     5     while (fibNacho <= 4000000) {
 
-Here's where the fun starts. A _while_ loop is a control flow statement, available in many programming languages other than JavaScript, which allows code to be executed repeatedly based on a boolean parameter, in this example _fibNacho <= 4000000_. A _boolean_ is a statement that returns two and only two possible values: ####true#### or ####false####.
+Here's where the fun starts. A _while_ loop is a control flow statement, available in many programming languages other than JavaScript, which allows code to be executed repeatedly based on a boolean parameter, in this example _fibNacho <= 4000000_. A _boolean_ is a statement that returns two and only two possible values: ###true### or ####false####.
 
 ---
 
