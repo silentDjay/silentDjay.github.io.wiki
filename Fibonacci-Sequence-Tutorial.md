@@ -29,7 +29,7 @@ Let's look at this particular solution to the problem line-by-line
 
     1     var fibNacho = 1;
 
-Here, we are declaring, or creating, a new variable (with the _var_ JavaScript keyword) called _fibNacho_, and we are assigning to it an initial value of 1, a number.
+Here, we are declaring, or creating, a new variable (with the _var_ JavaScript keyword) called _fibNacho_, and we are assigning to it an initial value of 1, a number. As you'll see later in the tutorial, you'll see that fibNacho is intended to store the 'current' Fibonacci number in the sequence.
 
     2     var prevNacho = 0;
 
@@ -37,7 +37,7 @@ We also declare a variable called _prevNacho_ and assign it the value of 0.
 
     3     var sumEvenNacho = 0;
 
-Yet another new variable, called _sumEvenNacho_, is given the value of 0.
+Yet another new variable, called _sumEvenNacho_, is given the value of 0. Given this variable's and fibNacho's initial values, we can see that this particular solution starts the Fibonacci sequence with 0 and 1.
 
     4     var fibNachoKeep;
 
@@ -45,8 +45,11 @@ And our final variable, _fibNachoKeep_, is declared but not given any initial va
 
     5     while (fibNacho <= 4000000) {
 
-Here's where the fun starts. A _while_ loop is a control flow statement, available in many programming languages other than JavaScript, which allows code to be executed repeatedly based on a boolean parameter, in this example _fibNacho <= 4000000_. A _boolean_ is a statement that returns two and only two possible values: **true** or **false**.
+Here's where the fun starts. A _while_ loop is a control flow statement, available in many programming languages in addition to JavaScript, which allows code to be executed repeatedly based on a boolean parameter, in this example, _fibNacho <= 4000000_. A _boolean_ is a statement that returns two and only two possible values: **true** or **false**. We can interpret this in plain english as 'while the variable fibNacho's value is less than or equal to (<=) four million (4000000), execute the code between the next opening curly brace ({) and the ending curly brace (}, on line 12).' 
 
+    6       if (fibNacho % 2 === 0){
+
+This is the first line of code inside our while loop. An _if statement_ ensures certain criteria before executing the code within its own set of curly braces, opening at the end of this line and ending in this example on line 8. The if statement  qualifying criteria is determined within the parentheses following our 'if'. In JavaScript, what is typically referred to as the percent sign (%) is the modulus symbol. Its function is to return the remainder of the division of two numbers. In this example, fibNacho % 2 returns the remainder of the value of fibNacho divided by 2.  
 ---
 
 ###Sources Cited###
