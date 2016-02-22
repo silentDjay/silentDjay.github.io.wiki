@@ -2,9 +2,18 @@ This week's blog entry will be a little different. You know all the wonderful tu
 
 Write one tutorial-style post that explains one technical thing you've learned in the past two weeks.
 
-Here are a few ideas:
+_By considering the terms in the Fibonacci sequence whose values do not exceed 4 million, find the sum of the even-valued terms._
 
-How to center an element using CSS
-How to make a card flip using CSS
-How to solve one of our smaller challenges, step-by-step, explaining each step along the way
-The sky's the limit! Or at least the past two weeks are...
+    var fibNacho = 1;
+    var prevNacho = 0;
+    var sumEvenNacho = 0;
+    var fibNachoKeep;
+    while (fibNacho <= 4000000) {
+    if (fibNacho % 2 === 0){
+        sumEvenNacho = sumEvenNacho + fibNacho;
+    }
+    fibNachoKeep = fibNacho;
+    fibNacho = fibNacho + prevNacho;
+    prevNacho = fibNachoKeep;
+    }
+    console.log(sumEvenNacho);
