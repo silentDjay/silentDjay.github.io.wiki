@@ -1,12 +1,11 @@
-Journal, Week 4
+This tutorial will cover the steps for a jquery solution for the following task:
 
-Here is the assignment I'll tutorialize:
-
-Modal
 - Create an HTML page with a button on it.
 - When you click the button, show a modal using jQuery.
 - When you click the greyed out background, hide the modal.
 - When you click the [X] close button, hide the modal.
+
+To clarify, a modal is a graphical control element subordinate to an application's main window which creates a mode where the main window can't be used.
 
 ##Create an HTML page with a button on it.##
 In the HTML, you'll not only need to include the button, but also the element for the modal itself, which will initially be hidden via CSS properties. Below is the HTML for the button and the Modal. Note the class/Id names used, as I'll reference them later.
@@ -70,3 +69,6 @@ $(".modalX").on("click", function () {
 ```
 
 Finally, when we click on the button with class `modalX`, we DO want the modal to be hidden. Because it is a child element of `.modal`, for which we already disabled the functionality, we need to specify that we want to enable it specifically for this element, and that's exactly what we're doing here.
+
+####Sources Cited####
+1. https://en.wikipedia.org/wiki/Modal_window
