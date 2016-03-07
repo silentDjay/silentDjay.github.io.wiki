@@ -26,7 +26,7 @@ In the HTML, you'll not only need to include the button, but also the element fo
 </div>
 ```
 
-And the default CSS styling for the .modalHolder class. 'display: none' ensures the modal is hidden by default.
+And the default CSS styling for the `.modalHolder` class. `display: none` ensures the modal is hidden by default.
 ```
 .modalHolder {
   display: none;
@@ -41,7 +41,7 @@ $("#modalButton").on("click", function () {
 });
 ```
 
-In plain english, when the user clicks on the element with ID "modalButton", the text content of the element that was clicked, `$(this)` is changed to `YOU FAILED` and the class `revealed` is added to all elements with the `modalHolder` class. Here is the CSS Styling for the `revealed` class:
+In plain english, when the user clicks on the element with ID `modalButton`, the text content of the element that was clicked, `$(this)` is changed to `YOU FAILED` and the class `revealed` is added to all elements with the `modalHolder` class. Here is the CSS Styling for the `revealed` class:
 
 ```
 .modalHolder.revealed {
@@ -61,7 +61,7 @@ $('.modal').click(function (e) {
     e.stopPropagation();
   });
 ```
-Click events take effect not only when you click on the specified element, but also on any of its children, unless otherwise specified. In the first event function above, we create a click event for the entire .modalHolder element, and with the second, we specify that if an element with the `modal` class (or any of its children, including .modalX - see below) is clicked, we shouldn't do what we otherwise would (via the `.stopPropagation()` method).
+Click events take effect not only when you click on the specified element, but also on any of its children, unless otherwise specified. In the first event function above, we create a click event for the entire .modalHolder element, and with the second, we specify that if an element with the `modal` class (or any of its children, including `.modalX` - see below) is clicked, we shouldn't do what we otherwise would (via the `.stopPropagation()` method).
 
 ##When you click the [X] close button, hide the modal.##
 
