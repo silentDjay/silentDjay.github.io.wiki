@@ -8,8 +8,6 @@ Modal
 - When you click the greyed out background, hide the modal.
 - When you click the [X] close button, hide the modal.
 
---- Let's go through this step by step
-
 ##Create an HTML page with a button on it.##
 In the HTML, you'll not only need to include the button, but also the element for the modal itself, which will initially be hidden via CSS properties. Below is the HTML for the button and the Modal. Note the class/Id names used, as I'll reference them later.
 
