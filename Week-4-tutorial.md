@@ -3,10 +3,10 @@ Journal, Week 4
 Here is the assignment I'll tutorialize:
 
 Modal
-Create an HTML page with a button on it.
-When you click the button, show a modal using jQuery.
-When you click the greyed out background, hide the modal.
-When you click the [X] close button, hide the modal.
+- Create an HTML page with a button on it.
+- When you click the button, show a modal using jQuery.
+- When you click the greyed out background, hide the modal.
+- When you click the [X] close button, hide the modal.
 
 --- Let's go through this step by step
 
